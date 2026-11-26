@@ -8,4 +8,6 @@ end
 set -gx EDITOR vi
 set -gx COLORTERM truecolor
 
-# starship init fish | source
+alias la='ls -a'
+alias ll='ls -alF'
+alias l='ls -CF'
