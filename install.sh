@@ -9,10 +9,10 @@ BACKUP_DIR="$HOME/.dotfiles-backup/$(date +%Y%m%d-%H%M%S)"
 TOP_ENTRIES=(".bashrc" ".vimrc")
 
 # Entries under .config to link into $HOME/.config
-CONFIG_ENTRIES=("fish" "helix" "lazygit" "nvim" "starship.toml")
+CONFIG_ENTRIES=("fish" "helix" "lazygit" "nvim" "starship.toml" "ghostty")
 
-info()  { printf '\033[1;34m[INFO]\033[0m %s\n' "$*"; }
-warn()  { printf '\033[1;33m[WARN]\033[0m %s\n' "$*"; }
+info() { printf '\033[1;34m[INFO]\033[0m %s\n' "$*"; }
+warn() { printf '\033[1;33m[WARN]\033[0m %s\n' "$*"; }
 error() { printf '\033[1;31m[ERROR]\033[0m %s\n' "$*" >&2; }
 
 # Replace $dst with a symlink to $src, backing up anything already there.
